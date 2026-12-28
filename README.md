@@ -1,6 +1,8 @@
-# Learning 07: Spring Microservices Mastery
+# Legacy Reference: Spring Microservices Mastery
 
 A beginner-oriented microservices textbook built from independent Spring Boot services and a plain-Java Saga lab. It teaches service boundaries, database ownership, synchronous HTTP, idempotency, transactional outbox mechanics, compensation, resilience decisions, observability and failure testing without requiring Kafka or Docker for the foundation.
+
+> **Superseded for curriculum study:** [Spring Microservices Masterclass](../spring-microservices-masterclass/README.md) is the canonical, complete microservices interview curriculum. This repository preserves its runnable code and history; no parallel curriculum expansion will be added here.
 
 ## Read before running
 
